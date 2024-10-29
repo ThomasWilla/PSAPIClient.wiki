@@ -18,18 +18,85 @@
 '''
 
 # Parameters
+
+
+**-ClientID **
+
 |||
 |-|-|
-|Type||
-|Aliases||
-|Position||
-|Default values||
-|Required||    
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|True| 
+   
 
-        # USer Proxy Credentinals
-        [Parameter(Mandatory = $false)]
-        [switch]
-        $ProxyUseDefaultCredentials,
-        [Parameter(ParameterSetName = "create_new")]
-        [string]
-        $InstanceName = $null
+** -ClientSecret  **
+
+|||
+|-|-|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|True|    
+
+
+** -TokenEndpoint  **
+
+|||
+|-|-|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|True|  
+
+
+** -APIEndpoint **
+
+|||
+|-|-|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|True|
+
+** -Proxy**
+
+|||
+|-|-|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|false|  
+
+
+** -ProxyUseDefaultCredentials**
+
+|||
+|-|-|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|false|  
+
+## Parameter Set (one is requiered)
+
+** -InstanceName **
+
+|||
+|-|-|
+|Parameter set|create_new|
+|Type|String|
+|Position|Named|
+|Default values|False|
+|Required|false| 
+
+
+** -SelectRunningInstance  **
+
+|||
+|-|-|
+|Parameter set|select_one|
+|Type|Dynamvic ValidateSet as string|
+|Position|Named|
+|Default values|False|
+|Required|false|
