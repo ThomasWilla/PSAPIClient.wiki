@@ -18,7 +18,7 @@
 '''
 
 # Parameters
-
+|----|-----|
 |Type||
 |Aliases||
 |Position||
