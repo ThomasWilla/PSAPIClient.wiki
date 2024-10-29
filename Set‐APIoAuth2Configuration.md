@@ -20,7 +20,7 @@
 # Parameters
 
 
-**-ClientID **
+**-ClientID**
 
 |||
 |-|-|
@@ -30,7 +30,7 @@
 |Required|True| 
    
 
-** -ClientSecret  **
+**-ClientSecret**
 
 |||
 |-|-|
@@ -40,7 +40,7 @@
 |Required|True|    
 
 
-** -TokenEndpoint  **
+**-TokenEndpoint**
 
 |||
 |-|-|
@@ -59,7 +59,7 @@
 |Default values|False|
 |Required|True|
 
-** -Proxy**
+**-Proxy**
 
 |||
 |-|-|
@@ -69,7 +69,7 @@
 |Required|false|  
 
 
-** -ProxyUseDefaultCredentials**
+**-ProxyUseDefaultCredentials**
 
 |||
 |-|-|
@@ -78,9 +78,10 @@
 |Default values|False|
 |Required|false|  
 
-## Parameter Set (one is requiered)
+## Parameter Set
+One is oprtion is requiered
 
-** -InstanceName **
+**-InstanceName**
 
 |||
 |-|-|
@@ -91,7 +92,7 @@
 |Required|false| 
 
 
-** -SelectRunningInstance  **
+**-SelectRunningInstance **
 
 |||
 |-|-|
