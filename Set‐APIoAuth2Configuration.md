@@ -1,21 +1,21 @@
 # Syntax
-'''
+
 [-ClientID <string>]
 [-ClientSecret <string>]
 [-TokenEndpoint <string>]
 [-APIEndpoint <string>]
 [-InstanceName <string>] [ParameterSetName create_new]
 [-SelectRunningInstance <string> [ParameterSetName select_one]
-'''
+
 # Examples 1 Create New Instance
-'''
+```
 Set-APIoAuth2Configuration -ClientID YOUR_CLIENT_ID -ClientSecret YOUR_CLIENT_SECRET -TokenEndpoint YOUR_TOKEN_ENDPOINT_URL -APIEndpoint YOUR_API_ENDPOINT_URL -Instance YOUR_INSTANCE_NAME
-'''
+```
 
 # Examples 2 Select running Instance
-'''
+```
 Set-APIoAuth2Configuration -ClientID YOUR_CLIENT_ID -ClientSecret YOUR_CLIENT_SECRET -TokenEndpoint YOUR_TOKEN_ENDPOINT_URL -APIEndpoint YOUR_API_ENDPOINT_URL -SelectRunningInstance  SELECT_YOUR_INSTANCE_NAME
-'''
+```
 
 # Parameters
 
